@@ -1,0 +1,174 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #65704A;
+    color: #722F42;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* MAIN CARD */
+
+.card {
+    background: #F8F3EA;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+/* TOP TEXT */
+
+.top-text {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #722F42;
+    margin-bottom: 25px;
+}
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #F2C9D2;
+    margin-bottom: 20px;
+}
+
+/* NAME */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #722F42;
+    margin-bottom: 8px;
+}
+
+/* SUBTITLE */
+
+.subtitle {
+    color: #65704A;
+    font-size: 13px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* DESCRIPTION */
+
+.description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #65564F;
+    margin-bottom: 25px;
+}
+
+/* PASSIONS */
+
+.passions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 32px;
+}
+
+.passions span {
+    background: #F2C9D2;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #722F42;
+}
+
+/* SOCIAL TITLE */
+
+.social-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #722F42;
+    margin-bottom: 18px;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #65704A;
+    background: #E9E9D9;
+    padding: 15px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.social-links a:hover {
+    background: #F2C9D2;
+    color: #722F42;
+    transform: translateY(-3px);
+}
+
+/* SOCIAL ICONS */
+
+.social-links svg {
+    width: 23px;
+    height: 23px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 30px;
+    color: #65704A;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* PHONE ADAPTATION */
+
+@media (max-width: 480px) {
+
+    .card {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+}
